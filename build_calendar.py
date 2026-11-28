@@ -37,6 +37,8 @@ DROP_TITLES = {
 }
 # Jaehrliche Einzeltermine, die durch den wiederkehrenden St.-Josef-Eintrag abgedeckt sind
 DROP_PATTERN = re.compile(r"^St\. Josef Steiermark \d{4}$")
+# Ueberfluessiger Titel-Zusatz " Steiermark" bzw. " Steiermark JJJJ"
+STRIP_SUFFIX = re.compile(r"\s+Steiermark(\s+\d{4})?$")
 JOSEF_DESCRIPTION = (
     "Der 19. März (St. Josef) ist ein Feiertag im Sinne des Landesrechts und somit "
     "nicht generell arbeitsfrei. In der Steiermark wird der Heilige Josef als "
@@ -157,6 +159,10 @@ def transform(events):
         title = clean_title(summary)
         if title in DROP_TITLES or DROP_PATTERN.match(title):
             continue
+
+        # Kalender ist ohnehin nur Steiermark; das Jahr steht im Datum:
+        # "Sommerferien Steiermark 2027" -> "Sommerferien"
+        title = STRIP_SUFFIX.sub("", title)
 
         ev = [l for l in ev if prop_name(l) != "LOCATION"]
         ev = set_prop(ev, "SUMMARY", title)

@@ -14,6 +14,7 @@ https://geoaig.github.io/kalender-steiermark/ferien.ics
 - Bundesweite Feiertage (ohne „(§)“ im Titel) sowie Heiliger Abend, Karfreitag und Silvester
 - St. Josef (19. März, Landesfeiertag Steiermark) als ein wiederkehrender Termin
 - Schulferien Steiermark (Semester-, Oster-, Pfingst-, Sommer-, Herbst-, Weihnachtsferien, Allerseelen)
+- Kurze Titel ohne Zusatz „Steiermark“ und ohne Jahreszahl (z. B. „Sommerferien“)
 - Nicht enthalten: Landesfeiertage anderer Bundesländer (St. Florian, St. Rupert,
   Tag der Volksabstimmung, St. Martin, St. Leopold)
 

@@ -38,7 +38,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
  ien/2000/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2000
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20000221
 DTEND;VALUE=DATE:20000227
@@ -62,7 +62,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
  ien/2000/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2000
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20000415
 DTEND;VALUE=DATE:20000426
@@ -117,7 +117,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
  ien/2000/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2000
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20000610
 DTEND;VALUE=DATE:20000614
@@ -149,7 +149,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
  ien/2000/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2000
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20000708
 DTEND;VALUE=DATE:20000911
@@ -196,7 +196,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
  ien/2000/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2000
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20001102
 DTEND;VALUE=DATE:20001103
@@ -232,7 +232,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
  ien/2000/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2000
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20001224
 DTEND;VALUE=DATE:20010107
@@ -278,7 +278,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
  ien/2001/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2001
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20010219
 DTEND;VALUE=DATE:20010225
@@ -289,7 +289,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
  ien/2001/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2001
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20010407
 DTEND;VALUE=DATE:20010418
@@ -333,7 +333,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
  ien/2001/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2001
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20010602
 DTEND;VALUE=DATE:20010606
@@ -365,7 +365,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
  ien/2001/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2001
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20010707
 DTEND;VALUE=DATE:20010910
@@ -376,7 +376,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
  ien/2001/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2001
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20011102
 DTEND;VALUE=DATE:20011103
@@ -388,7 +388,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
  ien/2001/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2001
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20011224
 DTEND;VALUE=DATE:20020107
@@ -400,7 +400,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
  ien/2002/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2002
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20020218
 DTEND;VALUE=DATE:20020224
@@ -411,7 +411,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
  ien/2002/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2002
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20020323
 DTEND;VALUE=DATE:20020403
@@ -455,7 +455,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
  ien/2002/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2002
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20020518
 DTEND;VALUE=DATE:20020522
@@ -487,7 +487,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
  ien/2002/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2002
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20020706
 DTEND;VALUE=DATE:20020909
@@ -498,7 +498,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
  ien/2002/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2002
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20021102
 DTEND;VALUE=DATE:20021103
@@ -510,7 +510,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
  ien/2002/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2002
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20021223
 DTEND;VALUE=DATE:20030107
@@ -522,7 +522,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
  ien/2003/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2003
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20030217
 DTEND;VALUE=DATE:20030223
@@ -533,7 +533,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
  ien/2003/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2003
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20030412
 DTEND;VALUE=DATE:20030423
@@ -577,7 +577,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
  ien/2003/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2003
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20030607
 DTEND;VALUE=DATE:20030611
@@ -609,7 +609,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
  ien/2003/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2003
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20030705
 DTEND;VALUE=DATE:20030908
@@ -620,7 +620,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
  ien/2003/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2003
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20031102
 DTEND;VALUE=DATE:20031103
@@ -632,7 +632,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
  ien/2003/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2003
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20031224
 DTEND;VALUE=DATE:20040107
@@ -644,7 +644,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
  ien/2004/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2004
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20040216
 DTEND;VALUE=DATE:20040222
@@ -655,7 +655,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
  ien/2004/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2004
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20040403
 DTEND;VALUE=DATE:20040414
@@ -699,7 +699,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
  ien/2004/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2004
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20040529
 DTEND;VALUE=DATE:20040602
@@ -731,7 +731,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
  ien/2004/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2004
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20040710
 DTEND;VALUE=DATE:20040913
@@ -742,7 +742,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
  ien/2004/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2004
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20041102
 DTEND;VALUE=DATE:20041103
@@ -754,7 +754,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
  ien/2004/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2004
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20041224
 DTEND;VALUE=DATE:20050107
@@ -766,7 +766,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
  ien/2005/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2005
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20050221
 DTEND;VALUE=DATE:20050227
@@ -777,7 +777,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
  ien/2005/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2005
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20050319
 DTEND;VALUE=DATE:20050330
@@ -821,7 +821,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
  ien/2005/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2005
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20050514
 DTEND;VALUE=DATE:20050518
@@ -853,7 +853,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
  ien/2005/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2005
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20050709
 DTEND;VALUE=DATE:20050912
@@ -864,7 +864,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
  ien/2005/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2005
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20051102
 DTEND;VALUE=DATE:20051103
@@ -876,7 +876,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
  ien/2005/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2005
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20051224
 DTEND;VALUE=DATE:20060108
@@ -888,7 +888,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
  ien/2006/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2006
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20060220
 DTEND;VALUE=DATE:20060226
@@ -899,7 +899,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
  ien/2006/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2006
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20060408
 DTEND;VALUE=DATE:20060419
@@ -943,7 +943,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
  ien/2006/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2006
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20060603
 DTEND;VALUE=DATE:20060607
@@ -975,7 +975,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
  ien/2006/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2006
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20060708
 DTEND;VALUE=DATE:20060911
@@ -986,7 +986,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
  ien/2006/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2006
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20061102
 DTEND;VALUE=DATE:20061103
@@ -998,7 +998,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
  ien/2006/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2006
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20061224
 DTEND;VALUE=DATE:20070107
@@ -1010,7 +1010,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
  ien/2007/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2007
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20070219
 DTEND;VALUE=DATE:20070225
@@ -1021,7 +1021,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
  ien/2007/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2007
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20070331
 DTEND;VALUE=DATE:20070411
@@ -1065,7 +1065,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
  ien/2007/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2007
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20070526
 DTEND;VALUE=DATE:20070530
@@ -1097,7 +1097,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
  ien/2007/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2007
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20070707
 DTEND;VALUE=DATE:20070910
@@ -1108,7 +1108,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
  ien/2007/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2007
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20071102
 DTEND;VALUE=DATE:20071103
@@ -1120,7 +1120,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
  ien/2007/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2007
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20071224
 DTEND;VALUE=DATE:20080107
@@ -1132,7 +1132,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
  ien/2008/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2008
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20080218
 DTEND;VALUE=DATE:20080224
@@ -1143,7 +1143,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
  ien/2008/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2008
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20080315
 DTEND;VALUE=DATE:20080326
@@ -1187,7 +1187,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
  ien/2008/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2008
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20080510
 DTEND;VALUE=DATE:20080514
@@ -1219,7 +1219,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
  ien/2008/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2008
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20080705
 DTEND;VALUE=DATE:20080908
@@ -1230,7 +1230,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
  ien/2008/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2008
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20081102
 DTEND;VALUE=DATE:20081103
@@ -1242,7 +1242,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
  ien/2008/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2008
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20081224
 DTEND;VALUE=DATE:20090107
@@ -1254,7 +1254,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
  ien/2009/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2009
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20090216
 DTEND;VALUE=DATE:20090222
@@ -1265,7 +1265,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
  ien/2009/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2009
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20090404
 DTEND;VALUE=DATE:20090415
@@ -1309,7 +1309,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
  ien/2009/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2009
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20090530
 DTEND;VALUE=DATE:20090603
@@ -1341,7 +1341,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
  ien/2009/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2009
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20090711
 DTEND;VALUE=DATE:20090914
@@ -1352,7 +1352,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
  ien/2009/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2009
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20091102
 DTEND;VALUE=DATE:20091103
@@ -1364,7 +1364,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
  ien/2009/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2009
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20091224
 DTEND;VALUE=DATE:20100107
@@ -1376,7 +1376,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
  ien/2010/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2010
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20100215
 DTEND;VALUE=DATE:20100221
@@ -1387,7 +1387,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
  ien/2010/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2010
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20100327
 DTEND;VALUE=DATE:20100407
@@ -1431,7 +1431,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
  ien/2010/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2010
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20100522
 DTEND;VALUE=DATE:20100526
@@ -1463,7 +1463,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
  ien/2010/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2010
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20100710
 DTEND;VALUE=DATE:20100913
@@ -1474,7 +1474,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
  ien/2010/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2010
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20101102
 DTEND;VALUE=DATE:20101103
@@ -1486,7 +1486,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
  ien/2010/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2010
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20101224
 DTEND;VALUE=DATE:20110107
@@ -1498,7 +1498,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
  ien/2011/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2011
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20110221
 DTEND;VALUE=DATE:20110227
@@ -1509,7 +1509,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
  ien/2011/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2011
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20110416
 DTEND;VALUE=DATE:20110427
@@ -1553,7 +1553,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
  ien/2011/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2011
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20110611
 DTEND;VALUE=DATE:20110615
@@ -1585,7 +1585,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
  ien/2011/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2011
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20110709
 DTEND;VALUE=DATE:20110912
@@ -1596,7 +1596,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
  ien/2011/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2011
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20111102
 DTEND;VALUE=DATE:20111103
@@ -1608,7 +1608,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
  ien/2011/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2011
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20111224
 DTEND;VALUE=DATE:20120108
@@ -1620,7 +1620,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
  ien/2012/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2012
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20120220
 DTEND;VALUE=DATE:20120226
@@ -1631,7 +1631,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
  ien/2012/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2012
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20120331
 DTEND;VALUE=DATE:20120411
@@ -1675,7 +1675,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
  ien/2012/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2012
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20120526
 DTEND;VALUE=DATE:20120530
@@ -1707,7 +1707,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
  ien/2012/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2012
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20120707
 DTEND;VALUE=DATE:20120910
@@ -1718,7 +1718,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
  ien/2012/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2012
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20121102
 DTEND;VALUE=DATE:20121103
@@ -1730,7 +1730,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
  ien/2012/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2012
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20121224
 DTEND;VALUE=DATE:20130107
@@ -1742,7 +1742,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
  ien/2013/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2013
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20130218
 DTEND;VALUE=DATE:20130224
@@ -1753,7 +1753,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
  ien/2013/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2013
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20130323
 DTEND;VALUE=DATE:20130403
@@ -1797,7 +1797,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
  ien/2013/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2013
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20130518
 DTEND;VALUE=DATE:20130522
@@ -1829,7 +1829,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
  ien/2013/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2013
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20130706
 DTEND;VALUE=DATE:20130909
@@ -1840,7 +1840,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
  ien/2013/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2013
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20131102
 DTEND;VALUE=DATE:20131103
@@ -1852,7 +1852,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
  ien/2013/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2013
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20131223
 DTEND;VALUE=DATE:20140107
@@ -1864,7 +1864,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
  ien/2014/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2014
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20140217
 DTEND;VALUE=DATE:20140223
@@ -1875,7 +1875,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
  ien/2014/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2014
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20140412
 DTEND;VALUE=DATE:20140423
@@ -1919,7 +1919,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
  ien/2014/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2014
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20140607
 DTEND;VALUE=DATE:20140611
@@ -1951,7 +1951,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
  ien/2014/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2014
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20140705
 DTEND;VALUE=DATE:20140908
@@ -1962,7 +1962,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
  ien/2014/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2014
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20141102
 DTEND;VALUE=DATE:20141103
@@ -1974,7 +1974,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
  ien/2014/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2014
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20141224
 DTEND;VALUE=DATE:20150107
@@ -1986,7 +1986,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
  ien/2015/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2015
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20150216
 DTEND;VALUE=DATE:20150222
@@ -1997,7 +1997,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
  ien/2015/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2015
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20150328
 DTEND;VALUE=DATE:20150408
@@ -2041,7 +2041,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
  ien/2015/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2015
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20150523
 DTEND;VALUE=DATE:20150527
@@ -2073,7 +2073,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
  ien/2015/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2015
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20150711
 DTEND;VALUE=DATE:20150914
@@ -2084,7 +2084,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
  ien/2015/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2015
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20151102
 DTEND;VALUE=DATE:20151103
@@ -2096,7 +2096,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
  ien/2015/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2015
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20151224
 DTEND;VALUE=DATE:20160107
@@ -2108,7 +2108,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
  ien/2016/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2016
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20160215
 DTEND;VALUE=DATE:20160221
@@ -2119,7 +2119,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
  ien/2016/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2016
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20160319
 DTEND;VALUE=DATE:20160330
@@ -2163,7 +2163,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
  ien/2016/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2016
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20160514
 DTEND;VALUE=DATE:20160518
@@ -2195,7 +2195,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
  ien/2016/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2016
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20160709
 DTEND;VALUE=DATE:20160912
@@ -2206,7 +2206,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
  ien/2016/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2016
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20161102
 DTEND;VALUE=DATE:20161103
@@ -2218,7 +2218,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
  ien/2016/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2016
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20161224
 DTEND;VALUE=DATE:20170108
@@ -2230,7 +2230,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
  ien/2017/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2017
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20170220
 DTEND;VALUE=DATE:20170226
@@ -2241,7 +2241,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
  ien/2017/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2017
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20170408
 DTEND;VALUE=DATE:20170419
@@ -2285,7 +2285,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
  ien/2017/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2017
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20170603
 DTEND;VALUE=DATE:20170607
@@ -2317,7 +2317,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
  ien/2017/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2017
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20170708
 DTEND;VALUE=DATE:20170911
@@ -2328,7 +2328,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
  ien/2017/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2017
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
@@ -2340,7 +2340,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
  ien/2017/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2017
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20171224
 DTEND;VALUE=DATE:20180107
@@ -2352,7 +2352,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
  ien/2018/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2018
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20180219
 DTEND;VALUE=DATE:20180225
@@ -2363,7 +2363,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
  ien/2018/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2018
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20180324
 DTEND;VALUE=DATE:20180404
@@ -2407,7 +2407,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
  ien/2018/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2018
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20180519
 DTEND;VALUE=DATE:20180523
@@ -2439,7 +2439,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
  ien/2018/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2018
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20180707
 DTEND;VALUE=DATE:20180910
@@ -2450,7 +2450,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
  ien/2018/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2018
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20181102
 DTEND;VALUE=DATE:20181103
@@ -2462,7 +2462,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
  ien/2018/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2018
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20181224
 DTEND;VALUE=DATE:20190107
@@ -2474,7 +2474,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
  ien/2019/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2019
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20190218
 DTEND;VALUE=DATE:20190224
@@ -2485,7 +2485,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
  ien/2019/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2019
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20190413
 DTEND;VALUE=DATE:20190424
@@ -2529,7 +2529,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
  ien/2019/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2019
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20190608
 DTEND;VALUE=DATE:20190612
@@ -2561,7 +2561,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
  ien/2019/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2019
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20190706
 DTEND;VALUE=DATE:20190909
@@ -2572,7 +2572,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
  ien/2019/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2019
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20191102
 DTEND;VALUE=DATE:20191103
@@ -2584,7 +2584,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
  ien/2019/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2019
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20191223
 DTEND;VALUE=DATE:20200107
@@ -2596,7 +2596,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2020
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20200217
 DTEND;VALUE=DATE:20200223
@@ -2607,7 +2607,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2020
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20200404
 DTEND;VALUE=DATE:20200415
@@ -2651,7 +2651,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2020
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20200530
 DTEND;VALUE=DATE:20200603
@@ -2683,7 +2683,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2020
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20200711
 DTEND;VALUE=DATE:20200914
@@ -2695,7 +2695,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2020
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20201027
 DTEND;VALUE=DATE:20201101
@@ -2706,7 +2706,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2020
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20201102
 DTEND;VALUE=DATE:20201103
@@ -2718,7 +2718,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2020
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20201224
 DTEND;VALUE=DATE:20210107
@@ -2730,7 +2730,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2021
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20210215
 DTEND;VALUE=DATE:20210221
@@ -2741,7 +2741,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2021
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20210327
 DTEND;VALUE=DATE:20210406
@@ -2785,7 +2785,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2021
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20210522
 DTEND;VALUE=DATE:20210525
@@ -2817,7 +2817,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2021
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20210710
 DTEND;VALUE=DATE:20210913
@@ -2829,7 +2829,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2021
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20211027
 DTEND;VALUE=DATE:20211101
@@ -2840,7 +2840,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2021
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20211102
 DTEND;VALUE=DATE:20211103
@@ -2852,7 +2852,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2021
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20211224
 DTEND;VALUE=DATE:20220107
@@ -2864,7 +2864,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2022
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20220221
 DTEND;VALUE=DATE:20220227
@@ -2875,7 +2875,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2022
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20220409
 DTEND;VALUE=DATE:20220419
@@ -2919,7 +2919,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2022
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20220604
 DTEND;VALUE=DATE:20220607
@@ -2951,7 +2951,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2022
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20220709
 DTEND;VALUE=DATE:20220912
@@ -2963,7 +2963,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2022
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221101
@@ -2974,7 +2974,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2022
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20221102
 DTEND;VALUE=DATE:20221103
@@ -2986,7 +2986,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2022
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20221224
 DTEND;VALUE=DATE:20230108
@@ -2998,7 +2998,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2023
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20230220
 DTEND;VALUE=DATE:20230226
@@ -3009,7 +3009,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2023
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20230401
 DTEND;VALUE=DATE:20230411
@@ -3053,7 +3053,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2023
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20230527
 DTEND;VALUE=DATE:20230530
@@ -3085,7 +3085,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2023
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20230708
 DTEND;VALUE=DATE:20230911
@@ -3097,7 +3097,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2023
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20231027
 DTEND;VALUE=DATE:20231101
@@ -3108,7 +3108,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2023
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20231102
 DTEND;VALUE=DATE:20231103
@@ -3120,7 +3120,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2023
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20231224
 DTEND;VALUE=DATE:20240107
@@ -3132,7 +3132,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2024
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20240219
 DTEND;VALUE=DATE:20240225
@@ -3143,7 +3143,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2024
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20240323
 DTEND;VALUE=DATE:20240402
@@ -3187,7 +3187,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2024
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240521
@@ -3219,7 +3219,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2024
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20240706
 DTEND;VALUE=DATE:20240909
@@ -3231,7 +3231,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2024
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241101
@@ -3242,7 +3242,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2024
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20241102
 DTEND;VALUE=DATE:20241103
@@ -3254,7 +3254,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2024
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20241223
 DTEND;VALUE=DATE:20250107
@@ -3266,7 +3266,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2025
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20250217
 DTEND;VALUE=DATE:20250223
@@ -3277,7 +3277,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2025
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20250412
 DTEND;VALUE=DATE:20250422
@@ -3321,7 +3321,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2025
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20250607
 DTEND;VALUE=DATE:20250610
@@ -3353,7 +3353,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2025
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20250705
 DTEND;VALUE=DATE:20250908
@@ -3365,7 +3365,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2025
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20251027
 DTEND;VALUE=DATE:20251101
@@ -3376,7 +3376,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2025
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20251102
 DTEND;VALUE=DATE:20251103
@@ -3388,7 +3388,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2025
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20251224
 DTEND;VALUE=DATE:20260107
@@ -3400,7 +3400,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2026
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260222
@@ -3411,7 +3411,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2026
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260407
@@ -3455,7 +3455,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2026
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260526
@@ -3487,7 +3487,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2026
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260914
@@ -3499,7 +3499,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2026
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261101
@@ -3510,7 +3510,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2026
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
@@ -3522,7 +3522,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2026
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270107
@@ -3534,7 +3534,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2027
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270221
@@ -3545,7 +3545,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2027
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270330
@@ -3589,7 +3589,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2027
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270518
@@ -3621,7 +3621,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2027
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270913
@@ -3633,7 +3633,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2027
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271101
@@ -3644,7 +3644,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2027
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
@@ -3656,7 +3656,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2027
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20280107
@@ -3668,7 +3668,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2028
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20280221
 DTEND;VALUE=DATE:20280227
@@ -3679,7 +3679,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2028
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20280408
 DTEND;VALUE=DATE:20280418
@@ -3723,7 +3723,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2028
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20280603
 DTEND;VALUE=DATE:20280606
@@ -3755,7 +3755,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2028
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20280708
 DTEND;VALUE=DATE:20280911
@@ -3767,7 +3767,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2028
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20281027
 DTEND;VALUE=DATE:20281101
@@ -3778,7 +3778,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2028
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20281102
 DTEND;VALUE=DATE:20281103
@@ -3790,7 +3790,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2028
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20281224
 DTEND;VALUE=DATE:20290107
@@ -3802,7 +3802,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2029
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20290219
 DTEND;VALUE=DATE:20290225
@@ -3813,7 +3813,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2029
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20290324
 DTEND;VALUE=DATE:20290403
@@ -3857,7 +3857,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2029
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20290519
 DTEND;VALUE=DATE:20290522
@@ -3889,7 +3889,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2029
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20290707
 DTEND;VALUE=DATE:20290910
@@ -3901,7 +3901,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2029
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20291027
 DTEND;VALUE=DATE:20291101
@@ -3912,7 +3912,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2029
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20291102
 DTEND;VALUE=DATE:20291103
@@ -3924,7 +3924,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2029
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20291224
 DTEND;VALUE=DATE:20300107
@@ -3936,7 +3936,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2030
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20300218
 DTEND;VALUE=DATE:20300224
@@ -3947,7 +3947,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2030
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20300413
 DTEND;VALUE=DATE:20300423
@@ -3991,7 +3991,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2030
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20300608
 DTEND;VALUE=DATE:20300611
@@ -4023,7 +4023,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2030
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20300706
 DTEND;VALUE=DATE:20300909
@@ -4035,7 +4035,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2030
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20301027
 DTEND;VALUE=DATE:20301101
@@ -4046,7 +4046,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2030
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20301102
 DTEND;VALUE=DATE:20301103
@@ -4058,7 +4058,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2030
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20301223
 DTEND;VALUE=DATE:20310107
@@ -4070,7 +4070,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2031
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20310217
 DTEND;VALUE=DATE:20310223
@@ -4081,7 +4081,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2031
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20310405
 DTEND;VALUE=DATE:20310415
@@ -4125,7 +4125,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2031
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20310531
 DTEND;VALUE=DATE:20310603
@@ -4157,7 +4157,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2031
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20310705
 DTEND;VALUE=DATE:20310908
@@ -4169,7 +4169,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2031
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20311027
 DTEND;VALUE=DATE:20311101
@@ -4180,7 +4180,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2031
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20311102
 DTEND;VALUE=DATE:20311103
@@ -4192,7 +4192,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2031
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20311224
 DTEND;VALUE=DATE:20320107
@@ -4204,7 +4204,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2032
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20320216
 DTEND;VALUE=DATE:20320222
@@ -4215,7 +4215,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2032
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20320320
 DTEND;VALUE=DATE:20320330
@@ -4259,7 +4259,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2032
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20320515
 DTEND;VALUE=DATE:20320518
@@ -4291,7 +4291,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2032
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20320710
 DTEND;VALUE=DATE:20320913
@@ -4303,7 +4303,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2032
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20321027
 DTEND;VALUE=DATE:20321101
@@ -4314,7 +4314,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2032
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20321102
 DTEND;VALUE=DATE:20321103
@@ -4326,7 +4326,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2032
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20321224
 DTEND;VALUE=DATE:20330107
@@ -4338,7 +4338,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2033
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20330221
 DTEND;VALUE=DATE:20330227
@@ -4349,7 +4349,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2033
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20330409
 DTEND;VALUE=DATE:20330419
@@ -4393,7 +4393,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2033
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20330604
 DTEND;VALUE=DATE:20330607
@@ -4425,7 +4425,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2033
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20330709
 DTEND;VALUE=DATE:20330912
@@ -4437,7 +4437,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2033
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20331027
 DTEND;VALUE=DATE:20331101
@@ -4448,7 +4448,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2033
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20331102
 DTEND;VALUE=DATE:20331103
@@ -4460,7 +4460,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2033
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20331224
 DTEND;VALUE=DATE:20340108
@@ -4472,7 +4472,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2034
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20340220
 DTEND;VALUE=DATE:20340226
@@ -4483,7 +4483,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2034
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20340401
 DTEND;VALUE=DATE:20340411
@@ -4527,7 +4527,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2034
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20340527
 DTEND;VALUE=DATE:20340530
@@ -4559,7 +4559,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2034
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20340708
 DTEND;VALUE=DATE:20340911
@@ -4571,7 +4571,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2034
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20341027
 DTEND;VALUE=DATE:20341101
@@ -4582,7 +4582,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2034
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20341102
 DTEND;VALUE=DATE:20341103
@@ -4594,7 +4594,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2034
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20341224
 DTEND;VALUE=DATE:20350107
@@ -4606,7 +4606,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
-SUMMARY:Semesterferien Steiermark 2035
+SUMMARY:Semesterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20350219
 DTEND;VALUE=DATE:20350225
@@ -4617,7 +4617,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
-SUMMARY:Osterferien Steiermark 2035
+SUMMARY:Osterferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20350317
 DTEND;VALUE=DATE:20350327
@@ -4661,7 +4661,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
-SUMMARY:Pfingstferien Steiermark 2035
+SUMMARY:Pfingstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20350512
 DTEND;VALUE=DATE:20350515
@@ -4693,7 +4693,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
-SUMMARY:Sommerferien Steiermark 2035
+SUMMARY:Sommerferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20350707
 DTEND;VALUE=DATE:20350910
@@ -4705,7 +4705,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
-SUMMARY:Herbstferien Steiermark 2035
+SUMMARY:Herbstferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20351027
 DTEND;VALUE=DATE:20351101
@@ -4716,7 +4716,7 @@ DTSTAMP:20241210T122317Z
 DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
-SUMMARY:Allerseelen Steiermark 2035
+SUMMARY:Allerseelen
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20351102
 DTEND;VALUE=DATE:20351103
@@ -4728,7 +4728,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
-SUMMARY:Weihnachtsferien Steiermark 2035
+SUMMARY:Weihnachtsferien
 CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20351224
 DTEND;VALUE=DATE:20360107
