@@ -27,13 +27,19 @@ Quelle: [feiertage-oesterreich.at](https://www.feiertage-oesterreich.at/)
 3. Die Abo-URL oben einfügen > **Hinzufügen**
 4. Ordnername z. B. „Feiertage + Schulferien Steiermark“ > **OK**
 
-Outlook holt Änderungen selbst ab (je nach Einstellung alle paar Stunden bis einmal täglich).
+Outlook holt Änderungen selbst ab. Standardmäßig hält es sich dabei an die
+Empfehlung im Kalender (höchstens alle 12 Stunden). Für sofortige Aktualisierung bei
+jedem Senden/Empfangen: in den Internetkalender-Einstellungen **Ändern…** und das
+Häkchen bei **Aktualisierungslimit** entfernen.
 
 ## Feiertage und Ferien farbig unterscheiden
 
 Jeder Termin trägt eine Kategorie: `Feiertag` oder `Schulferien`.
-Outlook Classic ignoriert Farben aus .ics-Dateien, kann aber per bedingter
-Formatierung nach Kategorie einfärben:
+Outlook Classic übernimmt die Kategorien in der Regel automatisch in seine
+Kategorienliste und färbt die Termine ein; die Farben lassen sich unter
+**Start** > **Kategorisieren** > **Alle Kategorien…** ändern.
+
+Falls die Termine trotzdem nicht farbig erscheinen, hilft eine bedingte Formatierung:
 
 1. Im abonnierten Kalender: **Ansicht** > **Ansichtseinstellungen** > **Bedingte Formatierung**
 2. **Hinzufügen**, Name z. B. „Feiertage“, Farbe wählen
