@@ -28,6 +28,21 @@ Quelle: [feiertage-oesterreich.at](https://www.feiertage-oesterreich.at/)
 
 Outlook holt Änderungen selbst ab (je nach Einstellung alle paar Stunden bis einmal täglich).
 
+## Feiertage und Ferien farbig unterscheiden
+
+Jeder Termin trägt eine Kategorie: `Feiertag` oder `Schulferien`.
+Outlook Classic ignoriert Farben aus .ics-Dateien, kann aber per bedingter
+Formatierung nach Kategorie einfärben:
+
+1. Im abonnierten Kalender: **Ansicht** > **Ansichtseinstellungen** > **Bedingte Formatierung**
+2. **Hinzufügen**, Name z. B. „Feiertage“, Farbe wählen
+3. **Bedingung…** > Registerkarte **Weitere Auswahlmöglichkeiten** > **Kategorien…**
+4. Falls `Feiertag` nicht in der Liste steht: **Neu…** > `Feiertag` anlegen
+   (genau so geschrieben) > anhaken > **OK** > **OK**
+5. Für die Ferien eine zweite Regel mit der Kategorie `Schulferien` und einer anderen Farbe anlegen
+
+Die Regeln gelten pro Outlook-Profil und müssen auf einem anderen PC neu angelegt werden.
+
 ## Funktionsweise
 
 - `build_calendar.py` (nur Python-Standardbibliothek) lädt beide Quellen, filtert,

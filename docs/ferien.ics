@@ -15,6 +15,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/neujahr-1-jaenner/
 SUMMARY:Neujahr
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20000101
 END:VEVENT
@@ -26,6 +27,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/heilige-drei-koenige-6-j
  aenner/
 SUMMARY:Heilige Drei Könige
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20000106
 END:VEVENT
@@ -37,6 +39,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2000
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20000221
 DTEND;VALUE=DATE:20000227
 END:VEVENT
@@ -49,6 +52,7 @@ DESCRIPTION:Der 19. März (St. Josef) ist ein Feiertag im Sinne des Landesr
  n haben geschlossen.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/hl-josef-19-maerz/
 SUMMARY:St. Josef
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20000319
 END:VEVENT
@@ -59,6 +63,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
  ien/2000/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2000
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20000415
 DTEND;VALUE=DATE:20000426
 END:VEVENT
@@ -71,6 +76,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20000421
 END:VEVENT
 BEGIN:VEVENT
@@ -80,6 +86,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20000424
 END:VEVENT
 BEGIN:VEVENT
@@ -89,6 +96,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/staatsfeiertag-1-mai/
 SUMMARY:Staatsfeiertag
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20000501
 END:VEVENT
@@ -99,6 +107,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20000601
 END:VEVENT
 BEGIN:VEVENT
@@ -109,6 +118,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2000
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20000610
 DTEND;VALUE=DATE:20000614
 END:VEVENT
@@ -119,6 +129,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20000612
 END:VEVENT
 BEGIN:VEVENT
@@ -128,6 +139,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20000622
 END:VEVENT
 BEGIN:VEVENT
@@ -138,6 +150,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2000
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20000708
 DTEND;VALUE=DATE:20000911
 END:VEVENT
@@ -149,6 +162,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/mariae-himmelfahrt-15-au
  gust/
 SUMMARY:Mariä Himmelfahrt
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20000815
 END:VEVENT
@@ -160,6 +174,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/nationalfeiertag-26-okto
  ber/
 SUMMARY:Nationalfeiertag
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20001026
 END:VEVENT
@@ -171,6 +186,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/allerheiligen-1-november
  /
 SUMMARY:Allerheiligen
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20001101
 END:VEVENT
@@ -181,6 +197,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
  ien/2000/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2000
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20001102
 DTEND;VALUE=DATE:20001103
 END:VEVENT
@@ -192,6 +209,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/mariae-empfaengnis-8-dez
  ember/
 SUMMARY:Mariä Empfängnis
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20001208
 END:VEVENT
@@ -203,6 +221,7 @@ DESCRIPTION:Der 24. Dezember (Heiliger Abend) ist kein gesetzlicher Feierta
  egelt.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/heiligabend-24-dezember/
 SUMMARY:Heiliger Abend
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20001224
 END:VEVENT
@@ -214,6 +233,7 @@ DESCRIPTION:Schulferien 2000: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2000
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20001224
 DTEND;VALUE=DATE:20010107
 END:VEVENT
@@ -224,6 +244,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/weihnachten-25-dezember/
 SUMMARY:Weihnachten
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20001225
 END:VEVENT
@@ -234,6 +255,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/stefanitag-26-dezember/
 SUMMARY:Stefanitag
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20001226
 END:VEVENT
@@ -245,6 +267,7 @@ DESCRIPTION:Der 31. Dezember (Silvester) ist kein gesetzlicher Feiertag. Di
  .
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/silvester-31-dezember/
 SUMMARY:Silvester
+CATEGORIES:Feiertag
 RRULE:FREQ=YEARLY
 DTSTART;VALUE=DATE:20001231
 END:VEVENT
@@ -256,6 +279,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2001
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20010219
 DTEND;VALUE=DATE:20010225
 END:VEVENT
@@ -266,6 +290,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
  ien/2001/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2001
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20010407
 DTEND;VALUE=DATE:20010418
 END:VEVENT
@@ -278,6 +303,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20010413
 END:VEVENT
 BEGIN:VEVENT
@@ -287,6 +313,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20010416
 END:VEVENT
 BEGIN:VEVENT
@@ -296,6 +323,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20010524
 END:VEVENT
 BEGIN:VEVENT
@@ -306,6 +334,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2001
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20010602
 DTEND;VALUE=DATE:20010606
 END:VEVENT
@@ -316,6 +345,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20010604
 END:VEVENT
 BEGIN:VEVENT
@@ -325,6 +355,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20010614
 END:VEVENT
 BEGIN:VEVENT
@@ -335,6 +366,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2001
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20010707
 DTEND;VALUE=DATE:20010910
 END:VEVENT
@@ -345,6 +377,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
  ien/2001/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2001
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20011102
 DTEND;VALUE=DATE:20011103
 END:VEVENT
@@ -356,6 +389,7 @@ DESCRIPTION:Schulferien 2001: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2001
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20011224
 DTEND;VALUE=DATE:20020107
 END:VEVENT
@@ -367,6 +401,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2002
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20020218
 DTEND;VALUE=DATE:20020224
 END:VEVENT
@@ -377,6 +412,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
  ien/2002/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2002
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20020323
 DTEND;VALUE=DATE:20020403
 END:VEVENT
@@ -389,6 +425,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20020329
 END:VEVENT
 BEGIN:VEVENT
@@ -398,6 +435,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20020401
 END:VEVENT
 BEGIN:VEVENT
@@ -407,6 +445,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20020509
 END:VEVENT
 BEGIN:VEVENT
@@ -417,6 +456,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2002
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20020518
 DTEND;VALUE=DATE:20020522
 END:VEVENT
@@ -427,6 +467,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20020520
 END:VEVENT
 BEGIN:VEVENT
@@ -436,6 +477,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20020530
 END:VEVENT
 BEGIN:VEVENT
@@ -446,6 +488,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2002
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20020706
 DTEND;VALUE=DATE:20020909
 END:VEVENT
@@ -456,6 +499,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
  ien/2002/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2002
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20021102
 DTEND;VALUE=DATE:20021103
 END:VEVENT
@@ -467,6 +511,7 @@ DESCRIPTION:Schulferien 2002: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2002
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20021223
 DTEND;VALUE=DATE:20030107
 END:VEVENT
@@ -478,6 +523,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2003
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20030217
 DTEND;VALUE=DATE:20030223
 END:VEVENT
@@ -488,6 +534,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
  ien/2003/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2003
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20030412
 DTEND;VALUE=DATE:20030423
 END:VEVENT
@@ -500,6 +547,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20030418
 END:VEVENT
 BEGIN:VEVENT
@@ -509,6 +557,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20030421
 END:VEVENT
 BEGIN:VEVENT
@@ -518,6 +567,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20030529
 END:VEVENT
 BEGIN:VEVENT
@@ -528,6 +578,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2003
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20030607
 DTEND;VALUE=DATE:20030611
 END:VEVENT
@@ -538,6 +589,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20030609
 END:VEVENT
 BEGIN:VEVENT
@@ -547,6 +599,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20030619
 END:VEVENT
 BEGIN:VEVENT
@@ -557,6 +610,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2003
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20030705
 DTEND;VALUE=DATE:20030908
 END:VEVENT
@@ -567,6 +621,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
  ien/2003/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2003
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20031102
 DTEND;VALUE=DATE:20031103
 END:VEVENT
@@ -578,6 +633,7 @@ DESCRIPTION:Schulferien 2003: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2003
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20031224
 DTEND;VALUE=DATE:20040107
 END:VEVENT
@@ -589,6 +645,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2004
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20040216
 DTEND;VALUE=DATE:20040222
 END:VEVENT
@@ -599,6 +656,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
  ien/2004/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2004
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20040403
 DTEND;VALUE=DATE:20040414
 END:VEVENT
@@ -611,6 +669,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20040409
 END:VEVENT
 BEGIN:VEVENT
@@ -620,6 +679,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20040412
 END:VEVENT
 BEGIN:VEVENT
@@ -629,6 +689,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20040520
 END:VEVENT
 BEGIN:VEVENT
@@ -639,6 +700,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2004
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20040529
 DTEND;VALUE=DATE:20040602
 END:VEVENT
@@ -649,6 +711,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20040531
 END:VEVENT
 BEGIN:VEVENT
@@ -658,6 +721,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20040610
 END:VEVENT
 BEGIN:VEVENT
@@ -668,6 +732,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2004
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20040710
 DTEND;VALUE=DATE:20040913
 END:VEVENT
@@ -678,6 +743,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
  ien/2004/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2004
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20041102
 DTEND;VALUE=DATE:20041103
 END:VEVENT
@@ -689,6 +755,7 @@ DESCRIPTION:Schulferien 2004: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2004
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20041224
 DTEND;VALUE=DATE:20050107
 END:VEVENT
@@ -700,6 +767,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2005
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20050221
 DTEND;VALUE=DATE:20050227
 END:VEVENT
@@ -710,6 +778,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
  ien/2005/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2005
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20050319
 DTEND;VALUE=DATE:20050330
 END:VEVENT
@@ -722,6 +791,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20050325
 END:VEVENT
 BEGIN:VEVENT
@@ -731,6 +801,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20050328
 END:VEVENT
 BEGIN:VEVENT
@@ -740,6 +811,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20050505
 END:VEVENT
 BEGIN:VEVENT
@@ -750,6 +822,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2005
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20050514
 DTEND;VALUE=DATE:20050518
 END:VEVENT
@@ -760,6 +833,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20050516
 END:VEVENT
 BEGIN:VEVENT
@@ -769,6 +843,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20050526
 END:VEVENT
 BEGIN:VEVENT
@@ -779,6 +854,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2005
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20050709
 DTEND;VALUE=DATE:20050912
 END:VEVENT
@@ -789,6 +865,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
  ien/2005/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2005
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20051102
 DTEND;VALUE=DATE:20051103
 END:VEVENT
@@ -800,6 +877,7 @@ DESCRIPTION:Schulferien 2005: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2005
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20051224
 DTEND;VALUE=DATE:20060108
 END:VEVENT
@@ -811,6 +889,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2006
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20060220
 DTEND;VALUE=DATE:20060226
 END:VEVENT
@@ -821,6 +900,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
  ien/2006/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2006
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20060408
 DTEND;VALUE=DATE:20060419
 END:VEVENT
@@ -833,6 +913,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20060414
 END:VEVENT
 BEGIN:VEVENT
@@ -842,6 +923,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20060417
 END:VEVENT
 BEGIN:VEVENT
@@ -851,6 +933,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20060525
 END:VEVENT
 BEGIN:VEVENT
@@ -861,6 +944,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2006
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20060603
 DTEND;VALUE=DATE:20060607
 END:VEVENT
@@ -871,6 +955,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20060605
 END:VEVENT
 BEGIN:VEVENT
@@ -880,6 +965,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20060615
 END:VEVENT
 BEGIN:VEVENT
@@ -890,6 +976,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2006
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20060708
 DTEND;VALUE=DATE:20060911
 END:VEVENT
@@ -900,6 +987,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
  ien/2006/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2006
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20061102
 DTEND;VALUE=DATE:20061103
 END:VEVENT
@@ -911,6 +999,7 @@ DESCRIPTION:Schulferien 2006: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2006
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20061224
 DTEND;VALUE=DATE:20070107
 END:VEVENT
@@ -922,6 +1011,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2007
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20070219
 DTEND;VALUE=DATE:20070225
 END:VEVENT
@@ -932,6 +1022,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
  ien/2007/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2007
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20070331
 DTEND;VALUE=DATE:20070411
 END:VEVENT
@@ -944,6 +1035,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20070406
 END:VEVENT
 BEGIN:VEVENT
@@ -953,6 +1045,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20070409
 END:VEVENT
 BEGIN:VEVENT
@@ -962,6 +1055,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20070517
 END:VEVENT
 BEGIN:VEVENT
@@ -972,6 +1066,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2007
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20070526
 DTEND;VALUE=DATE:20070530
 END:VEVENT
@@ -982,6 +1077,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20070528
 END:VEVENT
 BEGIN:VEVENT
@@ -991,6 +1087,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20070607
 END:VEVENT
 BEGIN:VEVENT
@@ -1001,6 +1098,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2007
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20070707
 DTEND;VALUE=DATE:20070910
 END:VEVENT
@@ -1011,6 +1109,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
  ien/2007/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2007
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20071102
 DTEND;VALUE=DATE:20071103
 END:VEVENT
@@ -1022,6 +1121,7 @@ DESCRIPTION:Schulferien 2007: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2007
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20071224
 DTEND;VALUE=DATE:20080107
 END:VEVENT
@@ -1033,6 +1133,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2008
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20080218
 DTEND;VALUE=DATE:20080224
 END:VEVENT
@@ -1043,6 +1144,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
  ien/2008/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2008
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20080315
 DTEND;VALUE=DATE:20080326
 END:VEVENT
@@ -1055,6 +1157,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20080321
 END:VEVENT
 BEGIN:VEVENT
@@ -1064,6 +1167,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20080324
 END:VEVENT
 BEGIN:VEVENT
@@ -1073,6 +1177,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20080501
 END:VEVENT
 BEGIN:VEVENT
@@ -1083,6 +1188,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2008
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20080510
 DTEND;VALUE=DATE:20080514
 END:VEVENT
@@ -1093,6 +1199,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20080512
 END:VEVENT
 BEGIN:VEVENT
@@ -1102,6 +1209,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20080522
 END:VEVENT
 BEGIN:VEVENT
@@ -1112,6 +1220,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2008
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20080705
 DTEND;VALUE=DATE:20080908
 END:VEVENT
@@ -1122,6 +1231,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
  ien/2008/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2008
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20081102
 DTEND;VALUE=DATE:20081103
 END:VEVENT
@@ -1133,6 +1243,7 @@ DESCRIPTION:Schulferien 2008: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2008
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20081224
 DTEND;VALUE=DATE:20090107
 END:VEVENT
@@ -1144,6 +1255,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2009
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20090216
 DTEND;VALUE=DATE:20090222
 END:VEVENT
@@ -1154,6 +1266,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
  ien/2009/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2009
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20090404
 DTEND;VALUE=DATE:20090415
 END:VEVENT
@@ -1166,6 +1279,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20090410
 END:VEVENT
 BEGIN:VEVENT
@@ -1175,6 +1289,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20090413
 END:VEVENT
 BEGIN:VEVENT
@@ -1184,6 +1299,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20090521
 END:VEVENT
 BEGIN:VEVENT
@@ -1194,6 +1310,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2009
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20090530
 DTEND;VALUE=DATE:20090603
 END:VEVENT
@@ -1204,6 +1321,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20090601
 END:VEVENT
 BEGIN:VEVENT
@@ -1213,6 +1331,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20090611
 END:VEVENT
 BEGIN:VEVENT
@@ -1223,6 +1342,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2009
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20090711
 DTEND;VALUE=DATE:20090914
 END:VEVENT
@@ -1233,6 +1353,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
  ien/2009/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2009
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20091102
 DTEND;VALUE=DATE:20091103
 END:VEVENT
@@ -1244,6 +1365,7 @@ DESCRIPTION:Schulferien 2009: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2009
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20091224
 DTEND;VALUE=DATE:20100107
 END:VEVENT
@@ -1255,6 +1377,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2010
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20100215
 DTEND;VALUE=DATE:20100221
 END:VEVENT
@@ -1265,6 +1388,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
  ien/2010/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2010
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20100327
 DTEND;VALUE=DATE:20100407
 END:VEVENT
@@ -1277,6 +1401,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20100402
 END:VEVENT
 BEGIN:VEVENT
@@ -1286,6 +1411,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20100405
 END:VEVENT
 BEGIN:VEVENT
@@ -1295,6 +1421,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20100513
 END:VEVENT
 BEGIN:VEVENT
@@ -1305,6 +1432,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2010
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20100522
 DTEND;VALUE=DATE:20100526
 END:VEVENT
@@ -1315,6 +1443,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20100524
 END:VEVENT
 BEGIN:VEVENT
@@ -1324,6 +1453,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20100603
 END:VEVENT
 BEGIN:VEVENT
@@ -1334,6 +1464,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2010
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20100710
 DTEND;VALUE=DATE:20100913
 END:VEVENT
@@ -1344,6 +1475,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
  ien/2010/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2010
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20101102
 DTEND;VALUE=DATE:20101103
 END:VEVENT
@@ -1355,6 +1487,7 @@ DESCRIPTION:Schulferien 2010: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2010
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20101224
 DTEND;VALUE=DATE:20110107
 END:VEVENT
@@ -1366,6 +1499,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2011
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20110221
 DTEND;VALUE=DATE:20110227
 END:VEVENT
@@ -1376,6 +1510,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
  ien/2011/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2011
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20110416
 DTEND;VALUE=DATE:20110427
 END:VEVENT
@@ -1388,6 +1523,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20110422
 END:VEVENT
 BEGIN:VEVENT
@@ -1397,6 +1533,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20110425
 END:VEVENT
 BEGIN:VEVENT
@@ -1406,6 +1543,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20110602
 END:VEVENT
 BEGIN:VEVENT
@@ -1416,6 +1554,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2011
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20110611
 DTEND;VALUE=DATE:20110615
 END:VEVENT
@@ -1426,6 +1565,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20110613
 END:VEVENT
 BEGIN:VEVENT
@@ -1435,6 +1575,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20110623
 END:VEVENT
 BEGIN:VEVENT
@@ -1445,6 +1586,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2011
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20110709
 DTEND;VALUE=DATE:20110912
 END:VEVENT
@@ -1455,6 +1597,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
  ien/2011/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2011
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20111102
 DTEND;VALUE=DATE:20111103
 END:VEVENT
@@ -1466,6 +1609,7 @@ DESCRIPTION:Schulferien 2011: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2011
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20111224
 DTEND;VALUE=DATE:20120108
 END:VEVENT
@@ -1477,6 +1621,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2012
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20120220
 DTEND;VALUE=DATE:20120226
 END:VEVENT
@@ -1487,6 +1632,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
  ien/2012/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2012
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20120331
 DTEND;VALUE=DATE:20120411
 END:VEVENT
@@ -1499,6 +1645,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20120406
 END:VEVENT
 BEGIN:VEVENT
@@ -1508,6 +1655,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20120409
 END:VEVENT
 BEGIN:VEVENT
@@ -1517,6 +1665,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20120517
 END:VEVENT
 BEGIN:VEVENT
@@ -1527,6 +1676,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2012
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20120526
 DTEND;VALUE=DATE:20120530
 END:VEVENT
@@ -1537,6 +1687,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20120528
 END:VEVENT
 BEGIN:VEVENT
@@ -1546,6 +1697,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20120607
 END:VEVENT
 BEGIN:VEVENT
@@ -1556,6 +1708,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2012
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20120707
 DTEND;VALUE=DATE:20120910
 END:VEVENT
@@ -1566,6 +1719,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
  ien/2012/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2012
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20121102
 DTEND;VALUE=DATE:20121103
 END:VEVENT
@@ -1577,6 +1731,7 @@ DESCRIPTION:Schulferien 2012: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2012
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20121224
 DTEND;VALUE=DATE:20130107
 END:VEVENT
@@ -1588,6 +1743,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2013
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20130218
 DTEND;VALUE=DATE:20130224
 END:VEVENT
@@ -1598,6 +1754,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
  ien/2013/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2013
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20130323
 DTEND;VALUE=DATE:20130403
 END:VEVENT
@@ -1610,6 +1767,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20130329
 END:VEVENT
 BEGIN:VEVENT
@@ -1619,6 +1777,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20130401
 END:VEVENT
 BEGIN:VEVENT
@@ -1628,6 +1787,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20130509
 END:VEVENT
 BEGIN:VEVENT
@@ -1638,6 +1798,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2013
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20130518
 DTEND;VALUE=DATE:20130522
 END:VEVENT
@@ -1648,6 +1809,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20130520
 END:VEVENT
 BEGIN:VEVENT
@@ -1657,6 +1819,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20130530
 END:VEVENT
 BEGIN:VEVENT
@@ -1667,6 +1830,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2013
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20130706
 DTEND;VALUE=DATE:20130909
 END:VEVENT
@@ -1677,6 +1841,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
  ien/2013/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2013
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20131102
 DTEND;VALUE=DATE:20131103
 END:VEVENT
@@ -1688,6 +1853,7 @@ DESCRIPTION:Schulferien 2013: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2013
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20131223
 DTEND;VALUE=DATE:20140107
 END:VEVENT
@@ -1699,6 +1865,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2014
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20140217
 DTEND;VALUE=DATE:20140223
 END:VEVENT
@@ -1709,6 +1876,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
  ien/2014/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2014
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20140412
 DTEND;VALUE=DATE:20140423
 END:VEVENT
@@ -1721,6 +1889,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20140418
 END:VEVENT
 BEGIN:VEVENT
@@ -1730,6 +1899,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20140421
 END:VEVENT
 BEGIN:VEVENT
@@ -1739,6 +1909,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20140529
 END:VEVENT
 BEGIN:VEVENT
@@ -1749,6 +1920,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2014
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20140607
 DTEND;VALUE=DATE:20140611
 END:VEVENT
@@ -1759,6 +1931,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20140609
 END:VEVENT
 BEGIN:VEVENT
@@ -1768,6 +1941,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20140619
 END:VEVENT
 BEGIN:VEVENT
@@ -1778,6 +1952,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2014
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20140705
 DTEND;VALUE=DATE:20140908
 END:VEVENT
@@ -1788,6 +1963,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
  ien/2014/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2014
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20141102
 DTEND;VALUE=DATE:20141103
 END:VEVENT
@@ -1799,6 +1975,7 @@ DESCRIPTION:Schulferien 2014: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2014
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20141224
 DTEND;VALUE=DATE:20150107
 END:VEVENT
@@ -1810,6 +1987,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2015
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20150216
 DTEND;VALUE=DATE:20150222
 END:VEVENT
@@ -1820,6 +1998,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
  ien/2015/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2015
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20150328
 DTEND;VALUE=DATE:20150408
 END:VEVENT
@@ -1832,6 +2011,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20150403
 END:VEVENT
 BEGIN:VEVENT
@@ -1841,6 +2021,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20150406
 END:VEVENT
 BEGIN:VEVENT
@@ -1850,6 +2031,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20150514
 END:VEVENT
 BEGIN:VEVENT
@@ -1860,6 +2042,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2015
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20150523
 DTEND;VALUE=DATE:20150527
 END:VEVENT
@@ -1870,6 +2053,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20150525
 END:VEVENT
 BEGIN:VEVENT
@@ -1879,6 +2063,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20150604
 END:VEVENT
 BEGIN:VEVENT
@@ -1889,6 +2074,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2015
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20150711
 DTEND;VALUE=DATE:20150914
 END:VEVENT
@@ -1899,6 +2085,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
  ien/2015/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2015
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20151102
 DTEND;VALUE=DATE:20151103
 END:VEVENT
@@ -1910,6 +2097,7 @@ DESCRIPTION:Schulferien 2015: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2015
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20151224
 DTEND;VALUE=DATE:20160107
 END:VEVENT
@@ -1921,6 +2109,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2016
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20160215
 DTEND;VALUE=DATE:20160221
 END:VEVENT
@@ -1931,6 +2120,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
  ien/2016/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2016
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20160319
 DTEND;VALUE=DATE:20160330
 END:VEVENT
@@ -1943,6 +2133,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20160325
 END:VEVENT
 BEGIN:VEVENT
@@ -1952,6 +2143,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20160328
 END:VEVENT
 BEGIN:VEVENT
@@ -1961,6 +2153,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20160505
 END:VEVENT
 BEGIN:VEVENT
@@ -1971,6 +2164,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2016
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20160514
 DTEND;VALUE=DATE:20160518
 END:VEVENT
@@ -1981,6 +2175,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20160516
 END:VEVENT
 BEGIN:VEVENT
@@ -1990,6 +2185,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20160526
 END:VEVENT
 BEGIN:VEVENT
@@ -2000,6 +2196,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2016
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20160709
 DTEND;VALUE=DATE:20160912
 END:VEVENT
@@ -2010,6 +2207,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
  ien/2016/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2016
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20161102
 DTEND;VALUE=DATE:20161103
 END:VEVENT
@@ -2021,6 +2219,7 @@ DESCRIPTION:Schulferien 2016: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2016
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20161224
 DTEND;VALUE=DATE:20170108
 END:VEVENT
@@ -2032,6 +2231,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2017
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20170220
 DTEND;VALUE=DATE:20170226
 END:VEVENT
@@ -2042,6 +2242,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
  ien/2017/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2017
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20170408
 DTEND;VALUE=DATE:20170419
 END:VEVENT
@@ -2054,6 +2255,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20170414
 END:VEVENT
 BEGIN:VEVENT
@@ -2063,6 +2265,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20170417
 END:VEVENT
 BEGIN:VEVENT
@@ -2072,6 +2275,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20170525
 END:VEVENT
 BEGIN:VEVENT
@@ -2082,6 +2286,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2017
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20170603
 DTEND;VALUE=DATE:20170607
 END:VEVENT
@@ -2092,6 +2297,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20170605
 END:VEVENT
 BEGIN:VEVENT
@@ -2101,6 +2307,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20170615
 END:VEVENT
 BEGIN:VEVENT
@@ -2111,6 +2318,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2017
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20170708
 DTEND;VALUE=DATE:20170911
 END:VEVENT
@@ -2121,6 +2329,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
  ien/2017/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2017
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 END:VEVENT
@@ -2132,6 +2341,7 @@ DESCRIPTION:Schulferien 2017: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2017
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20171224
 DTEND;VALUE=DATE:20180107
 END:VEVENT
@@ -2143,6 +2353,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2018
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20180219
 DTEND;VALUE=DATE:20180225
 END:VEVENT
@@ -2153,6 +2364,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
  ien/2018/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2018
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20180324
 DTEND;VALUE=DATE:20180404
 END:VEVENT
@@ -2165,6 +2377,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20180330
 END:VEVENT
 BEGIN:VEVENT
@@ -2174,6 +2387,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20180402
 END:VEVENT
 BEGIN:VEVENT
@@ -2183,6 +2397,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20180510
 END:VEVENT
 BEGIN:VEVENT
@@ -2193,6 +2408,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2018
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20180519
 DTEND;VALUE=DATE:20180523
 END:VEVENT
@@ -2203,6 +2419,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20180521
 END:VEVENT
 BEGIN:VEVENT
@@ -2212,6 +2429,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20180531
 END:VEVENT
 BEGIN:VEVENT
@@ -2222,6 +2440,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2018
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20180707
 DTEND;VALUE=DATE:20180910
 END:VEVENT
@@ -2232,6 +2451,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
  ien/2018/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2018
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20181102
 DTEND;VALUE=DATE:20181103
 END:VEVENT
@@ -2243,6 +2463,7 @@ DESCRIPTION:Schulferien 2018: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2018
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20181224
 DTEND;VALUE=DATE:20190107
 END:VEVENT
@@ -2254,6 +2475,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2019
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20190218
 DTEND;VALUE=DATE:20190224
 END:VEVENT
@@ -2264,6 +2486,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
  ien/2019/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2019
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20190413
 DTEND;VALUE=DATE:20190424
 END:VEVENT
@@ -2276,6 +2499,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20190419
 END:VEVENT
 BEGIN:VEVENT
@@ -2285,6 +2509,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20190422
 END:VEVENT
 BEGIN:VEVENT
@@ -2294,6 +2519,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20190530
 END:VEVENT
 BEGIN:VEVENT
@@ -2304,6 +2530,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2019
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20190608
 DTEND;VALUE=DATE:20190612
 END:VEVENT
@@ -2314,6 +2541,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20190610
 END:VEVENT
 BEGIN:VEVENT
@@ -2323,6 +2551,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20190620
 END:VEVENT
 BEGIN:VEVENT
@@ -2333,6 +2562,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2019
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20190706
 DTEND;VALUE=DATE:20190909
 END:VEVENT
@@ -2343,6 +2573,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
  ien/2019/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2019
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20191102
 DTEND;VALUE=DATE:20191103
 END:VEVENT
@@ -2354,6 +2585,7 @@ DESCRIPTION:Schulferien 2019: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2019
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20191223
 DTEND;VALUE=DATE:20200107
 END:VEVENT
@@ -2365,6 +2597,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2020
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20200217
 DTEND;VALUE=DATE:20200223
 END:VEVENT
@@ -2375,6 +2608,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2020
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20200404
 DTEND;VALUE=DATE:20200415
 END:VEVENT
@@ -2387,6 +2621,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20200410
 END:VEVENT
 BEGIN:VEVENT
@@ -2396,6 +2631,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20200413
 END:VEVENT
 BEGIN:VEVENT
@@ -2405,6 +2641,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20200521
 END:VEVENT
 BEGIN:VEVENT
@@ -2415,6 +2652,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2020
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20200530
 DTEND;VALUE=DATE:20200603
 END:VEVENT
@@ -2425,6 +2663,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20200601
 END:VEVENT
 BEGIN:VEVENT
@@ -2434,6 +2673,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20200611
 END:VEVENT
 BEGIN:VEVENT
@@ -2444,6 +2684,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2020
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20200711
 DTEND;VALUE=DATE:20200914
 END:VEVENT
@@ -2455,6 +2696,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2020
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20201027
 DTEND;VALUE=DATE:20201101
 END:VEVENT
@@ -2465,6 +2707,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
  ien/2020/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2020
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20201102
 DTEND;VALUE=DATE:20201103
 END:VEVENT
@@ -2476,6 +2719,7 @@ DESCRIPTION:Schulferien 2020: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2020
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20201224
 DTEND;VALUE=DATE:20210107
 END:VEVENT
@@ -2487,6 +2731,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2021
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20210215
 DTEND;VALUE=DATE:20210221
 END:VEVENT
@@ -2497,6 +2742,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2021
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20210327
 DTEND;VALUE=DATE:20210406
 END:VEVENT
@@ -2509,6 +2755,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20210402
 END:VEVENT
 BEGIN:VEVENT
@@ -2518,6 +2765,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20210405
 END:VEVENT
 BEGIN:VEVENT
@@ -2527,6 +2775,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20210513
 END:VEVENT
 BEGIN:VEVENT
@@ -2537,6 +2786,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2021
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20210522
 DTEND;VALUE=DATE:20210525
 END:VEVENT
@@ -2547,6 +2797,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20210524
 END:VEVENT
 BEGIN:VEVENT
@@ -2556,6 +2807,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20210603
 END:VEVENT
 BEGIN:VEVENT
@@ -2566,6 +2818,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2021
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20210710
 DTEND;VALUE=DATE:20210913
 END:VEVENT
@@ -2577,6 +2830,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2021
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20211027
 DTEND;VALUE=DATE:20211101
 END:VEVENT
@@ -2587,6 +2841,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
  ien/2021/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2021
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20211102
 DTEND;VALUE=DATE:20211103
 END:VEVENT
@@ -2598,6 +2853,7 @@ DESCRIPTION:Schulferien 2021: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2021
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20211224
 DTEND;VALUE=DATE:20220107
 END:VEVENT
@@ -2609,6 +2865,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2022
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20220221
 DTEND;VALUE=DATE:20220227
 END:VEVENT
@@ -2619,6 +2876,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2022
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20220409
 DTEND;VALUE=DATE:20220419
 END:VEVENT
@@ -2631,6 +2889,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20220415
 END:VEVENT
 BEGIN:VEVENT
@@ -2640,6 +2899,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20220418
 END:VEVENT
 BEGIN:VEVENT
@@ -2649,6 +2909,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20220526
 END:VEVENT
 BEGIN:VEVENT
@@ -2659,6 +2920,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2022
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20220604
 DTEND;VALUE=DATE:20220607
 END:VEVENT
@@ -2669,6 +2931,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20220606
 END:VEVENT
 BEGIN:VEVENT
@@ -2678,6 +2941,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20220616
 END:VEVENT
 BEGIN:VEVENT
@@ -2688,6 +2952,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2022
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20220709
 DTEND;VALUE=DATE:20220912
 END:VEVENT
@@ -2699,6 +2964,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2022
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221101
 END:VEVENT
@@ -2709,6 +2975,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
  ien/2022/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2022
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20221102
 DTEND;VALUE=DATE:20221103
 END:VEVENT
@@ -2720,6 +2987,7 @@ DESCRIPTION:Schulferien 2022: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2022
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20221224
 DTEND;VALUE=DATE:20230108
 END:VEVENT
@@ -2731,6 +2999,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2023
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20230220
 DTEND;VALUE=DATE:20230226
 END:VEVENT
@@ -2741,6 +3010,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2023
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20230401
 DTEND;VALUE=DATE:20230411
 END:VEVENT
@@ -2753,6 +3023,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20230407
 END:VEVENT
 BEGIN:VEVENT
@@ -2762,6 +3033,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20230410
 END:VEVENT
 BEGIN:VEVENT
@@ -2771,6 +3043,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20230518
 END:VEVENT
 BEGIN:VEVENT
@@ -2781,6 +3054,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2023
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20230527
 DTEND;VALUE=DATE:20230530
 END:VEVENT
@@ -2791,6 +3065,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20230529
 END:VEVENT
 BEGIN:VEVENT
@@ -2800,6 +3075,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20230608
 END:VEVENT
 BEGIN:VEVENT
@@ -2810,6 +3086,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2023
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20230708
 DTEND;VALUE=DATE:20230911
 END:VEVENT
@@ -2821,6 +3098,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2023
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20231027
 DTEND;VALUE=DATE:20231101
 END:VEVENT
@@ -2831,6 +3109,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
  ien/2023/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2023
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20231102
 DTEND;VALUE=DATE:20231103
 END:VEVENT
@@ -2842,6 +3121,7 @@ DESCRIPTION:Schulferien 2023: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2023
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20231224
 DTEND;VALUE=DATE:20240107
 END:VEVENT
@@ -2853,6 +3133,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2024
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20240219
 DTEND;VALUE=DATE:20240225
 END:VEVENT
@@ -2863,6 +3144,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2024
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20240323
 DTEND;VALUE=DATE:20240402
 END:VEVENT
@@ -2875,6 +3157,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20240329
 END:VEVENT
 BEGIN:VEVENT
@@ -2884,6 +3167,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20240401
 END:VEVENT
 BEGIN:VEVENT
@@ -2893,6 +3177,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20240509
 END:VEVENT
 BEGIN:VEVENT
@@ -2903,6 +3188,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2024
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240521
 END:VEVENT
@@ -2913,6 +3199,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20240520
 END:VEVENT
 BEGIN:VEVENT
@@ -2922,6 +3209,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20240530
 END:VEVENT
 BEGIN:VEVENT
@@ -2932,6 +3220,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2024
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20240706
 DTEND;VALUE=DATE:20240909
 END:VEVENT
@@ -2943,6 +3232,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2024
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241101
 END:VEVENT
@@ -2953,6 +3243,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
  ien/2024/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2024
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20241102
 DTEND;VALUE=DATE:20241103
 END:VEVENT
@@ -2964,6 +3255,7 @@ DESCRIPTION:Schulferien 2024: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2024
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20241223
 DTEND;VALUE=DATE:20250107
 END:VEVENT
@@ -2975,6 +3267,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2025
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20250217
 DTEND;VALUE=DATE:20250223
 END:VEVENT
@@ -2985,6 +3278,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2025
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20250412
 DTEND;VALUE=DATE:20250422
 END:VEVENT
@@ -2997,6 +3291,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20250418
 END:VEVENT
 BEGIN:VEVENT
@@ -3006,6 +3301,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20250421
 END:VEVENT
 BEGIN:VEVENT
@@ -3015,6 +3311,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20250529
 END:VEVENT
 BEGIN:VEVENT
@@ -3025,6 +3322,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2025
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20250607
 DTEND;VALUE=DATE:20250610
 END:VEVENT
@@ -3035,6 +3333,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20250609
 END:VEVENT
 BEGIN:VEVENT
@@ -3044,6 +3343,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20250619
 END:VEVENT
 BEGIN:VEVENT
@@ -3054,6 +3354,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2025
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20250705
 DTEND;VALUE=DATE:20250908
 END:VEVENT
@@ -3065,6 +3366,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2025
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20251027
 DTEND;VALUE=DATE:20251101
 END:VEVENT
@@ -3075,6 +3377,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
  ien/2025/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2025
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20251102
 DTEND;VALUE=DATE:20251103
 END:VEVENT
@@ -3086,6 +3389,7 @@ DESCRIPTION:Schulferien 2025: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2025
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20251224
 DTEND;VALUE=DATE:20260107
 END:VEVENT
@@ -3097,6 +3401,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2026
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260222
 END:VEVENT
@@ -3107,6 +3412,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2026
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260407
 END:VEVENT
@@ -3119,6 +3425,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20260403
 END:VEVENT
 BEGIN:VEVENT
@@ -3128,6 +3435,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20260406
 END:VEVENT
 BEGIN:VEVENT
@@ -3137,6 +3445,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20260514
 END:VEVENT
 BEGIN:VEVENT
@@ -3147,6 +3456,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2026
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260526
 END:VEVENT
@@ -3157,6 +3467,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20260525
 END:VEVENT
 BEGIN:VEVENT
@@ -3166,6 +3477,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20260604
 END:VEVENT
 BEGIN:VEVENT
@@ -3176,6 +3488,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2026
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260914
 END:VEVENT
@@ -3187,6 +3500,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2026
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261101
 END:VEVENT
@@ -3197,6 +3511,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
  ien/2026/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2026
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 END:VEVENT
@@ -3208,6 +3523,7 @@ DESCRIPTION:Schulferien 2026: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2026
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270107
 END:VEVENT
@@ -3219,6 +3535,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2027
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270221
 END:VEVENT
@@ -3229,6 +3546,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2027
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270330
 END:VEVENT
@@ -3241,6 +3559,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20270326
 END:VEVENT
 BEGIN:VEVENT
@@ -3250,6 +3569,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20270329
 END:VEVENT
 BEGIN:VEVENT
@@ -3259,6 +3579,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20270506
 END:VEVENT
 BEGIN:VEVENT
@@ -3269,6 +3590,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2027
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270518
 END:VEVENT
@@ -3279,6 +3601,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20270517
 END:VEVENT
 BEGIN:VEVENT
@@ -3288,6 +3611,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20270527
 END:VEVENT
 BEGIN:VEVENT
@@ -3298,6 +3622,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2027
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270913
 END:VEVENT
@@ -3309,6 +3634,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2027
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271101
 END:VEVENT
@@ -3319,6 +3645,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
  ien/2027/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2027
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 END:VEVENT
@@ -3330,6 +3657,7 @@ DESCRIPTION:Schulferien 2027: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2027
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20280107
 END:VEVENT
@@ -3341,6 +3669,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2028
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20280221
 DTEND;VALUE=DATE:20280227
 END:VEVENT
@@ -3351,6 +3680,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2028
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20280408
 DTEND;VALUE=DATE:20280418
 END:VEVENT
@@ -3363,6 +3693,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20280414
 END:VEVENT
 BEGIN:VEVENT
@@ -3372,6 +3703,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20280417
 END:VEVENT
 BEGIN:VEVENT
@@ -3381,6 +3713,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20280525
 END:VEVENT
 BEGIN:VEVENT
@@ -3391,6 +3724,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2028
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20280603
 DTEND;VALUE=DATE:20280606
 END:VEVENT
@@ -3401,6 +3735,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20280605
 END:VEVENT
 BEGIN:VEVENT
@@ -3410,6 +3745,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20280615
 END:VEVENT
 BEGIN:VEVENT
@@ -3420,6 +3756,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2028
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20280708
 DTEND;VALUE=DATE:20280911
 END:VEVENT
@@ -3431,6 +3768,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2028
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20281027
 DTEND;VALUE=DATE:20281101
 END:VEVENT
@@ -3441,6 +3779,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
  ien/2028/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2028
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20281102
 DTEND;VALUE=DATE:20281103
 END:VEVENT
@@ -3452,6 +3791,7 @@ DESCRIPTION:Schulferien 2028: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2028
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20281224
 DTEND;VALUE=DATE:20290107
 END:VEVENT
@@ -3463,6 +3803,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2029
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20290219
 DTEND;VALUE=DATE:20290225
 END:VEVENT
@@ -3473,6 +3814,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2029
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20290324
 DTEND;VALUE=DATE:20290403
 END:VEVENT
@@ -3485,6 +3827,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20290330
 END:VEVENT
 BEGIN:VEVENT
@@ -3494,6 +3837,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20290402
 END:VEVENT
 BEGIN:VEVENT
@@ -3503,6 +3847,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20290510
 END:VEVENT
 BEGIN:VEVENT
@@ -3513,6 +3858,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2029
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20290519
 DTEND;VALUE=DATE:20290522
 END:VEVENT
@@ -3523,6 +3869,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20290521
 END:VEVENT
 BEGIN:VEVENT
@@ -3532,6 +3879,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20290531
 END:VEVENT
 BEGIN:VEVENT
@@ -3542,6 +3890,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2029
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20290707
 DTEND;VALUE=DATE:20290910
 END:VEVENT
@@ -3553,6 +3902,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2029
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20291027
 DTEND;VALUE=DATE:20291101
 END:VEVENT
@@ -3563,6 +3913,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
  ien/2029/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2029
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20291102
 DTEND;VALUE=DATE:20291103
 END:VEVENT
@@ -3574,6 +3925,7 @@ DESCRIPTION:Schulferien 2029: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2029
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20291224
 DTEND;VALUE=DATE:20300107
 END:VEVENT
@@ -3585,6 +3937,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2030
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20300218
 DTEND;VALUE=DATE:20300224
 END:VEVENT
@@ -3595,6 +3948,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2030
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20300413
 DTEND;VALUE=DATE:20300423
 END:VEVENT
@@ -3607,6 +3961,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20300419
 END:VEVENT
 BEGIN:VEVENT
@@ -3616,6 +3971,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20300422
 END:VEVENT
 BEGIN:VEVENT
@@ -3625,6 +3981,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20300530
 END:VEVENT
 BEGIN:VEVENT
@@ -3635,6 +3992,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2030
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20300608
 DTEND;VALUE=DATE:20300611
 END:VEVENT
@@ -3645,6 +4003,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20300610
 END:VEVENT
 BEGIN:VEVENT
@@ -3654,6 +4013,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20300620
 END:VEVENT
 BEGIN:VEVENT
@@ -3664,6 +4024,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2030
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20300706
 DTEND;VALUE=DATE:20300909
 END:VEVENT
@@ -3675,6 +4036,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2030
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20301027
 DTEND;VALUE=DATE:20301101
 END:VEVENT
@@ -3685,6 +4047,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
  ien/2030/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2030
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20301102
 DTEND;VALUE=DATE:20301103
 END:VEVENT
@@ -3696,6 +4059,7 @@ DESCRIPTION:Schulferien 2030: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2030
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20301223
 DTEND;VALUE=DATE:20310107
 END:VEVENT
@@ -3707,6 +4071,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2031
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20310217
 DTEND;VALUE=DATE:20310223
 END:VEVENT
@@ -3717,6 +4082,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2031
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20310405
 DTEND;VALUE=DATE:20310415
 END:VEVENT
@@ -3729,6 +4095,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20310411
 END:VEVENT
 BEGIN:VEVENT
@@ -3738,6 +4105,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20310414
 END:VEVENT
 BEGIN:VEVENT
@@ -3747,6 +4115,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20310522
 END:VEVENT
 BEGIN:VEVENT
@@ -3757,6 +4126,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2031
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20310531
 DTEND;VALUE=DATE:20310603
 END:VEVENT
@@ -3767,6 +4137,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20310602
 END:VEVENT
 BEGIN:VEVENT
@@ -3776,6 +4147,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20310612
 END:VEVENT
 BEGIN:VEVENT
@@ -3786,6 +4158,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2031
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20310705
 DTEND;VALUE=DATE:20310908
 END:VEVENT
@@ -3797,6 +4170,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2031
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20311027
 DTEND;VALUE=DATE:20311101
 END:VEVENT
@@ -3807,6 +4181,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
  ien/2031/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2031
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20311102
 DTEND;VALUE=DATE:20311103
 END:VEVENT
@@ -3818,6 +4193,7 @@ DESCRIPTION:Schulferien 2031: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2031
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20311224
 DTEND;VALUE=DATE:20320107
 END:VEVENT
@@ -3829,6 +4205,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2032
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20320216
 DTEND;VALUE=DATE:20320222
 END:VEVENT
@@ -3839,6 +4216,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2032
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20320320
 DTEND;VALUE=DATE:20320330
 END:VEVENT
@@ -3851,6 +4229,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20320326
 END:VEVENT
 BEGIN:VEVENT
@@ -3860,6 +4239,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20320329
 END:VEVENT
 BEGIN:VEVENT
@@ -3869,6 +4249,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20320506
 END:VEVENT
 BEGIN:VEVENT
@@ -3879,6 +4260,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2032
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20320515
 DTEND;VALUE=DATE:20320518
 END:VEVENT
@@ -3889,6 +4271,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20320517
 END:VEVENT
 BEGIN:VEVENT
@@ -3898,6 +4281,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20320527
 END:VEVENT
 BEGIN:VEVENT
@@ -3908,6 +4292,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2032
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20320710
 DTEND;VALUE=DATE:20320913
 END:VEVENT
@@ -3919,6 +4304,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2032
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20321027
 DTEND;VALUE=DATE:20321101
 END:VEVENT
@@ -3929,6 +4315,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
  ien/2032/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2032
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20321102
 DTEND;VALUE=DATE:20321103
 END:VEVENT
@@ -3940,6 +4327,7 @@ DESCRIPTION:Schulferien 2032: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2032
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20321224
 DTEND;VALUE=DATE:20330107
 END:VEVENT
@@ -3951,6 +4339,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2033
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20330221
 DTEND;VALUE=DATE:20330227
 END:VEVENT
@@ -3961,6 +4350,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2033
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20330409
 DTEND;VALUE=DATE:20330419
 END:VEVENT
@@ -3973,6 +4363,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20330415
 END:VEVENT
 BEGIN:VEVENT
@@ -3982,6 +4373,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20330418
 END:VEVENT
 BEGIN:VEVENT
@@ -3991,6 +4383,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20330526
 END:VEVENT
 BEGIN:VEVENT
@@ -4001,6 +4394,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2033
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20330604
 DTEND;VALUE=DATE:20330607
 END:VEVENT
@@ -4011,6 +4405,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20330606
 END:VEVENT
 BEGIN:VEVENT
@@ -4020,6 +4415,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20330616
 END:VEVENT
 BEGIN:VEVENT
@@ -4030,6 +4426,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2033
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20330709
 DTEND;VALUE=DATE:20330912
 END:VEVENT
@@ -4041,6 +4438,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2033
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20331027
 DTEND;VALUE=DATE:20331101
 END:VEVENT
@@ -4051,6 +4449,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
  ien/2033/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2033
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20331102
 DTEND;VALUE=DATE:20331103
 END:VEVENT
@@ -4062,6 +4461,7 @@ DESCRIPTION:Schulferien 2033: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2033
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20331224
 DTEND;VALUE=DATE:20340108
 END:VEVENT
@@ -4073,6 +4473,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2034
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20340220
 DTEND;VALUE=DATE:20340226
 END:VEVENT
@@ -4083,6 +4484,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2034
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20340401
 DTEND;VALUE=DATE:20340411
 END:VEVENT
@@ -4095,6 +4497,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20340407
 END:VEVENT
 BEGIN:VEVENT
@@ -4104,6 +4507,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20340410
 END:VEVENT
 BEGIN:VEVENT
@@ -4113,6 +4517,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20340518
 END:VEVENT
 BEGIN:VEVENT
@@ -4123,6 +4528,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2034
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20340527
 DTEND;VALUE=DATE:20340530
 END:VEVENT
@@ -4133,6 +4539,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20340529
 END:VEVENT
 BEGIN:VEVENT
@@ -4142,6 +4549,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20340608
 END:VEVENT
 BEGIN:VEVENT
@@ -4152,6 +4560,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2034
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20340708
 DTEND;VALUE=DATE:20340911
 END:VEVENT
@@ -4163,6 +4572,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2034
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20341027
 DTEND;VALUE=DATE:20341101
 END:VEVENT
@@ -4173,6 +4583,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
  ien/2034/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2034
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20341102
 DTEND;VALUE=DATE:20341103
 END:VEVENT
@@ -4184,6 +4595,7 @@ DESCRIPTION:Schulferien 2034: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2034
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20341224
 DTEND;VALUE=DATE:20350107
 END:VEVENT
@@ -4195,6 +4607,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/semesterferi
  en/
 SUMMARY:Semesterferien Steiermark 2035
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20350219
 DTEND;VALUE=DATE:20350225
 END:VEVENT
@@ -4205,6 +4618,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/osterferien/
 SUMMARY:Osterferien Steiermark 2035
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20350317
 DTEND;VALUE=DATE:20350327
 END:VEVENT
@@ -4217,6 +4631,7 @@ DESCRIPTION:Seit 2019 kann der Karfreitag als sog. persönlicher Feiertag a
  H. B. und A. B.\, der Altkatholischen Kirche sowie der Methodistenkirche.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/karfreitag/
 SUMMARY:Karfreitag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20350323
 END:VEVENT
 BEGIN:VEVENT
@@ -4226,6 +4641,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/ostermontag/
 SUMMARY:Ostermontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20350326
 END:VEVENT
 BEGIN:VEVENT
@@ -4235,6 +4651,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/christi-himmelfahrt/
 SUMMARY:Christi Himmelfahrt
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20350503
 END:VEVENT
 BEGIN:VEVENT
@@ -4245,6 +4662,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/pfingstferie
  n/
 SUMMARY:Pfingstferien Steiermark 2035
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20350512
 DTEND;VALUE=DATE:20350515
 END:VEVENT
@@ -4255,6 +4673,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/pfingstmontag/
 SUMMARY:Pfingstmontag
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20350514
 END:VEVENT
 BEGIN:VEVENT
@@ -4264,6 +4683,7 @@ DESCRIPTION:Feiertag im Sinne des Bundesgesetzes und somit ein arbeitsfreie
  r Tag für gesamt Österreich.
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/fronleichnam/
 SUMMARY:Fronleichnam
+CATEGORIES:Feiertag
 DTSTART;VALUE=DATE:20350524
 END:VEVENT
 BEGIN:VEVENT
@@ -4274,6 +4694,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/sommerferien
  /
 SUMMARY:Sommerferien Steiermark 2035
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20350707
 DTEND;VALUE=DATE:20350910
 END:VEVENT
@@ -4285,6 +4706,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/herbstferien
  /
 SUMMARY:Herbstferien Steiermark 2035
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20351027
 DTEND;VALUE=DATE:20351101
 END:VEVENT
@@ -4295,6 +4717,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
  ien/2035/
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/festtage/allerseelen/
 SUMMARY:Allerseelen Steiermark 2035
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20351102
 DTEND;VALUE=DATE:20351103
 END:VEVENT
@@ -4306,6 +4729,7 @@ DESCRIPTION:Schulferien 2035: https://www.feiertage-oesterreich.at/schulfer
 URL;VALUE=URI:https://www.feiertage-oesterreich.at/schulferien/weihnachtsfe
  rien/
 SUMMARY:Weihnachtsferien Steiermark 2035
+CATEGORIES:Schulferien
 DTSTART;VALUE=DATE:20351224
 DTEND;VALUE=DATE:20360107
 END:VEVENT

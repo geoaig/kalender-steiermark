@@ -16,9 +16,13 @@ import tempfile
 import urllib.request
 from datetime import datetime, timezone
 
+# (URL, Kategorie) - die Kategorie wird jedem Termin der Quelle als CATEGORIES mitgegeben,
+# damit Outlook sie per bedingter Formatierung einfaerben kann.
 SOURCES = [
-    "https://www.feiertage-oesterreich.at/kalender-download/ics/feiertage-oesterreich.ics",
-    "https://www.feiertage-oesterreich.at/kalender-download/ics/schulferien-steiermark.ics",
+    ("https://www.feiertage-oesterreich.at/kalender-download/ics/feiertage-oesterreich.ics",
+     "Feiertag"),
+    ("https://www.feiertage-oesterreich.at/kalender-download/ics/schulferien-steiermark.ics",
+     "Schulferien"),
 ]
 DEFAULT_OUTPUT = os.path.join("docs", "ferien.ics")
 CALNAME = "Feiertage + Schulferien Steiermark"
@@ -125,6 +129,18 @@ def set_prop(event, name, value):
     return [f"{name}:{value}" if prop_name(l) == name else l for l in event]
 
 
+def with_category(event, category):
+    """Setzt CATEGORIES (ersetzt vorhandene) direkt hinter SUMMARY."""
+    out = []
+    for line in event:
+        if prop_name(line) == "CATEGORIES":
+            continue
+        out.append(line)
+        if prop_name(line) == "SUMMARY":
+            out.append(f"CATEGORIES:{category}")
+    return out
+
+
 # --------------------------------------------------------------------------- #
 # Transformation
 # --------------------------------------------------------------------------- #
@@ -219,6 +235,9 @@ def validate(text):
         raise CalendarError(f"Ausgabe: {begins} Termine, aber {len(uids)} UIDs")
     if begins < MIN_EVENTS_TOTAL:
         raise CalendarError(f"Ausgabe: nur {begins} Termine")
+    categories = sum(1 for l in lines if l.startswith("CATEGORIES:"))
+    if categories != begins:
+        raise CalendarError(f"Ausgabe: {begins} Termine, aber {categories} mit Kategorie")
     for bad in ("(§)", "LOCATION"):
         if any(bad in l for l in lines if not l.startswith(("DESCRIPTION", "URL"))):
             raise CalendarError(f"Ausgabe: enthaelt noch '{bad}'")
@@ -258,8 +277,8 @@ def main(argv):
 
     output = argv[1] if len(argv) > 1 else DEFAULT_OUTPUT
     events = []
-    for url in SOURCES:
-        events.extend(parse_events(fetch(url), url))
+    for url, category in SOURCES:
+        events.extend(with_category(ev, category) for ev in parse_events(fetch(url), url))
     events = sorted(transform(events), key=sort_key)
     content = render(events)
     count = validate(content)
