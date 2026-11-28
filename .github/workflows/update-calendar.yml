@@ -1,0 +1,57 @@
+name: Kalender aktualisieren
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # täglich 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kalender bauen
+        # Bei Fehlern bricht das Skript mit Exit 1 ab und lässt docs/ferien.ics unverändert.
+        run: python build_calendar.py docs/ferien.ics
+
+      - name: Datei prüfen
+        run: python build_calendar.py --validate docs/ferien.ics
+
+      - name: Änderungen committen
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ferien.ics
+          if git diff --cached --quiet; then
+            echo "Keine inhaltliche Änderung."
+          else
+            git commit -m "Kalender aktualisiert ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Keepalive (verhindert Deaktivierung nach 60 Tagen Inaktivität)
+        # GitHub schaltet geplante Workflows ab, wenn 60 Tage lang kein Commit erfolgt.
+        # Liegt der letzte Commit mehr als 45 Tage zurück, wird ein leerer Commit erzeugt.
+        run: |
+          last=$(git log -1 --format=%ct)
+          age_days=$(( ( $(date +%s) - last ) / 86400 ))
+          echo "Letzter Commit vor $age_days Tagen."
+          if [ "$age_days" -ge 45 ]; then
+            git commit --allow-empty -m "Keepalive: geplanten Workflow aktiv halten"
+            git push
+          fi
